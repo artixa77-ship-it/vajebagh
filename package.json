@@ -1,0 +1,27 @@
+{
+  "name": "vazhebagh",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "test": "node tests/gardens.mjs",
+    "desktop": "npm test && npm run build && node scripts/package.mjs",
+    "mac": "npm run desktop -- darwin",
+    "win": "npm run desktop -- win32"
+  },
+  "dependencies": {
+    "phaser": "^3.90.0"
+  },
+  "devDependencies": {
+    "@electron/packager": "^20.3.1",
+    "@fontsource-variable/vazirmatn": "^5.3.1",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.2"
+  },
+  "engines": {
+    "node": ">=24"
+  }
+}
